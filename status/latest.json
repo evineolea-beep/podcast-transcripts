@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-14 19:14 HKT",
+ "last_run": "2026-11-15 19:46 HKT",
  "shows": [
   {
    "show": "All-In",
@@ -8,7 +8,7 @@
    "link": "https://allinchamathjason.libsyn.com/jensen-ousted-as-nvidia-ceo-spy-scandal-export-restrictions-market-impact",
    "feed": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
    "status": "NEW",
-   "transcript": "PENDING: waiting for official transcript (Whisper fallback after 12h); Episode page: not found; YouTube: no link on episode page or feed"
+   "transcript": "Saved: transcripts/2026-11-14_All-In_Jensen-Ousted-as-Nvidia-CEO-Spy-Scandal-Export-Restrictions-Market-Impact.md (Machine transcription of official audio (faster-whisper small.en); no speaker names)"
   },
   {
    "show": "Forward Guidance (Blockworks)",
@@ -16,7 +16,7 @@
    "date": "2026-11-06 21:00 HKT",
    "link": "",
    "feed": "https://feeds.megaphone.fm/forwardguidance",
-   "status": "No new episode",
+   "status": "UNVERIFIED: feed newest is over 8 days old",
    "transcript": "Saved: transcripts/2026-11-06_Forward-Guidance_Long-Gold-And-Short-Semis-Into-Year-End-Weekly-Roundup.md (Machine transcription of official audio (faster-whisper small.en); no speaker names)"
   },
   {

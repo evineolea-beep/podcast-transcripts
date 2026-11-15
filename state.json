@@ -122,11 +122,14 @@
    "title": "Robinhood & Lighter: Why Wall Street Is Moving Onchain"
   },
   "8acea033-ba08-4e5a-ab7c-b543bc7e486f": {
+   "attempts": 1,
    "date": "2026-11-14T02:35:00+00:00",
+   "file": "transcripts/2026-11-14_All-In_Jensen-Ousted-as-Nvidia-CEO-Spy-Scandal-Export-Restrictions-Market-Impact.md",
    "link": "https://allinchamathjason.libsyn.com/jensen-ousted-as-nvidia-ceo-spy-scandal-export-restrictions-market-impact",
-   "reason": "waiting for official transcript (Whisper fallback after 12h); Episode page: not found; YouTube: no link on episode page or feed",
+   "reason": "",
    "show": "All-In",
-   "status": "pending",
+   "source": "Machine transcription of official audio (faster-whisper small.en); no speaker names",
+   "status": "saved",
    "title": "Jensen Ousted as Nvidia CEO: \"Spy\" Scandal, Export Restrictions, Market Impact"
   },
   "8c597438-75df-42fd-85bc-7c08156b38b6": {

@@ -1,14 +1,14 @@
 # Podcast status
-Last run: 2026-11-14 19:14 HKT
+Last run: 2026-11-15 19:46 HKT
 
 ## All-In
 - Status: NEW
 - Title: Jensen Ousted as Nvidia CEO: "Spy" Scandal, Export Restrictions, Market Impact (2026-11-14 10:35 HKT)
 - Link: https://allinchamathjason.libsyn.com/jensen-ousted-as-nvidia-ceo-spy-scandal-export-restrictions-market-impact
-- Transcript: PENDING: waiting for official transcript (Whisper fallback after 12h); Episode page: not found; YouTube: no link on episode page or feed
+- Transcript: Saved: transcripts/2026-11-14_All-In_Jensen-Ousted-as-Nvidia-CEO-Spy-Scandal-Export-Restrictions-Market-Impact.md (Machine transcription of official audio (faster-whisper small.en); no speaker names)
 
 ## Forward Guidance (Blockworks)
-- Status: No new episode
+- Status: UNVERIFIED: feed newest is over 8 days old
 - Title: Long Gold And Short Semis Into Year-End? | Weekly Roundup (2026-11-06 21:00 HKT)
 - Link: 
 - Transcript: Saved: transcripts/2026-11-06_Forward-Guidance_Long-Gold-And-Short-Semis-Into-Year-End-Weekly-Roundup.md (Machine transcription of official audio (faster-whisper small.en); no speaker names)
